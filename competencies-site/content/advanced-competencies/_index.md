@@ -9,4 +9,4 @@ weight = 20
 weight = 20
 +++
 
-The six advanced competencies. Choose one below to open its prompts.
+The four advanced competencies. Choose one below to open its prompts.
