@@ -12,7 +12,6 @@ Identify relevant artifacts from the human-centered design process that address 
 1. What techniques did you use to discover solutions to users’ needs?
 
 After each round of interviews and prototyping, we brainstormed solutions using a variety of techniques. We started off using the world's worst idea approach. From there, we talked to people outside of our group to get clarity on the advantages and disadvantages of focusing on particular features. To further generate ideas, we brainstormed in a group using a stream of consciousness style. After the second round of interviews, we made personas to better clarify user needs: 
-    
     1. Top Rater Ryan: This user's priority is the social aspect of the app. Ryan is especially interested in seeing friends' ratings and is the most active type of contributor. 
     2. Oldschool Ollie: This user's priority is determining when to go to the dining hall because they are living off-campus and use a smaller meal plan. 
     3. Healthy Harlow: This user's priority is supporting their health through ratings, comments, recipes, and nutrition information that is provided through the app. 
