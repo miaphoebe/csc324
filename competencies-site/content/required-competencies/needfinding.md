@@ -40,22 +40,22 @@ questions about letterboxd:
 1. **What is your most common use for the app?** logging film as a diary
 2. **What don’t you like?** nothing that they don't like
 3. **What do you wish it had?** free version is already good, don't need paid; does not wish for any additional features (“what more can an app do”)
-4. How often do you use it? whenever they see a movie, so it fluctuates; sometimes also randomly opens the app to see what friends are watching
+4. **How often do you use it?** whenever they see a movie, so it fluctuates; sometimes also randomly opens the app to see what friends are watching
 
 our app-specific questions:
-1. What are advantages/disadvantages for rating dhall menu?
+1. **What are advantages/disadvantages for rating dhall menu?**
   - dhall food is bad so wont get bell curve
   - no one will give more than 4 stars so ratings will be skewed
   - might want to label star ratings with meanings to account for that
-2. What features do you want in this app?
+2. **What features do you want in this app?**
   - should be able to create your own dish/set of dishes that you eat or mix together (e.g coffee and ice cream)
   - should have fun facts
-3. How frequently would you use it?
+3. **How frequently would you use it?**
   - would use it 1-3 times a day (every time wants to eat in dhall)
-4. How do you feel about mandatory login w/ Grinnell email?
+4. **How do you feel about mandatory login w/ Grinnell email?**
   - “i would like it” but not if you need a password (maybe email authenticate)
-5. What do you want it to look like for custom order stations?
+5. **What do you want it to look like for custom order stations?**
   - similar to idea about what features they wants but with a recipe that doesn't use pre-set dishes
-6. What would make you use the app?
+6. **What would make you use the app?**
   - if its like letterboxd its nice, sleek, and clean (so they would use it)
   - like the difference between grineats and nutrislice (grineats is way better)
