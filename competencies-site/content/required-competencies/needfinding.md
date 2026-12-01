@@ -24,6 +24,7 @@ Users may have different expectations for the app that we should consider. For e
   2. A useful feature would be an option to create your own dish or recipe that other people can use to combine food items in new ways at the dining hall.
 
 **Full interview notes**
+
 logging a film:
 - easy to do/did it without trouble
 - looked at actors other movies
