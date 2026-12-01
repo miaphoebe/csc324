@@ -18,6 +18,7 @@ Identify relevant artifacts from the human-centered design process that address 
 After conducting the interviews, we met as a group to compare notes and determine what the most important features would be for the app. We found that there was strong interest in this app because of both the social appeals and the fact that NutriSlice is widely disliked. 
 
 2. What did you learn about users’ needs from this process that you did not know beforehand?
+
 Users may have different expectations for the app that we should consider. For example, some users may want options for a level of anonymity that we hadn't considers, while others want their reviews to be clearly associated with them. The person I interviewed also brought up a few specific points I hadn't considered:
   1. They would not like the app if it required a password to log in because it would slow down use of the app too much.
   2. A useful feature would be an option to create your own dish or recipe that other people can use to combine food items in new ways at the dining hall.
