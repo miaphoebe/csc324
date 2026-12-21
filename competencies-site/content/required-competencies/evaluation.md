@@ -15,11 +15,13 @@ I conducted an interview with the same user from my initial research. I had them
 - Are there any features you found were unnecessary or that you would not use?
 - Would you use this app?
 - What features are missing that you would like to see on the app?
+
 **2. What were the results of this user study?**
 Overall, the interviewee liked the app. They did not have many notes while using the app, except that they were confused by the profile screen and would expect to be able to look at friends' ratings on that screen. After using the app, their comments were:
 - **Is there any part of the design or functionality that was frustrating or took too many steps to achieve your goal?** Finding the search bar was confusing because add doesn't mean search. Also, it should be searchable from the home page too. 
 -** Are there any features you found were unnecessary or that you would not use?** No, none.
 - **Would you use this app?** Yes, but only if other people were using it and it were on the app store.
 -** What features are missing that you would like to see on the app?** On the profile screen, friends' profiles and ratings should be accessible. 
+
 **3. What were the main points of future development that you took away from this activity?**
 Making the app accessible through publishing it as a website or putting it on the app store is our biggest next step. Before that, making a fully fleshed-out friends or followers feature and making a more complex social system are the main points of development I'd focus on. 
