@@ -23,7 +23,7 @@ Updating the home screen is reactive. The state of the home screen can't be set 
 Updating the home screen is reactive. The screen is rebuilt from a new state whenever the state changes. When the user saves, the new rating shows up right away as a pending change. Then, the screen grabs on the totals from the server. When another user rates something, the server pushes the new totals and the screen is redrawn with them. The menu and the pop-up's review box are built from futures, so they show a loading state and then fill in once they have the data.
 
 
-3. What technologies and/or libraries make-up each of the components?
+**3. What technologies and/or libraries make-up each of the components?**
 
 I used several features from Flutter and Dart to do this. 
 - Redrawing: StatefulWidget and setState() 
